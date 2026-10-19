@@ -1,7 +1,7 @@
 # GitHub usernames (one per line) whose pull requests are not closed by the
 # organization vetting bot even though they are not organization members.
 # Prefix a name with - to explicitly exclude that user from the allowlist.
-# last-updated: 2026-10-07T10:45:05
+# last-updated: 2026-10-19T06:42:49
 0Armaan025
 aarchiba
 aaronwmorris
@@ -117,6 +117,7 @@ davidmpaz
 DavoGrant
 DBerke
 dcrichton
+Debajeet-1411
 Deen-dot
 deepchatterjeeligo
 demitri
